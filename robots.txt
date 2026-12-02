@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://antsrodentsmichigancity.com/sitemap.xml
